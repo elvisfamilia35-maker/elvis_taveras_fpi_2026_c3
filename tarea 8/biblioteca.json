@@ -1,6 +1,6 @@
 {
-  "books": [],
-  "students": [],
-  "employees": [],
-  "loans": []
+  "libros": [],
+  "estudiantes": [],
+  "empleados": [],
+  "prestamos": []
 }
